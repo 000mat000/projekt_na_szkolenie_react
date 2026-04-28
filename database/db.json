@@ -1,0 +1,21 @@
+{
+  "cars": [
+    {
+      "id": "1",
+      "name": "BMW abcdef",
+      "rented": false
+    },
+    {
+      "id": "2",
+      "name": "Audi A4",
+      "rented": true,
+      "renter": {
+        "name": "aaa",
+        "email": "bbb.mail.com"
+      },
+      "startDate": "2026-04-28",
+      "endDate": "2026-04-29"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
